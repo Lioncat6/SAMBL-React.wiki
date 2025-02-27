@@ -1,4 +1,4 @@
-Table of Contents:
+## Table of Contents:
 * General Usage
 * Configuration
 * Harmony Parameters
