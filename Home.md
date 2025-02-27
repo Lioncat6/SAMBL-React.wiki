@@ -1,1 +1,4 @@
-Welcome to the SAMBL wiki!
+Table of Contents:
+* General Usage
+* Configuration
+* Harmony Parameters
