@@ -3,7 +3,7 @@ Some sources for info
  - [Metabrainz post](https://community.metabrainz.org/t/harmony-music-metadata-aggregator-and-musicbrainz-importer/698641/113?u=lioncat6)
  - [Other Metabrainz post](https://community.metabrainz.org/t/harmony-music-metadata-aggregator-and-musicbrainz-importer/698641/179?u=lioncat6)
 ### Harmony URL Formatting:
-  - `https://harmony.pulsewidth.org.uk/release?url=` + `Spotify album url` + `paramerters`
+  - SAMBL's Usage: `https://harmony.pulsewidth.org.uk/release?url=` + `Spotify album url` + `paramerters`
   - Most URL parameters will be formatted as `param`=`value` separated by `&` *(with the exception of some not having a value)*
 
 ### Providers
