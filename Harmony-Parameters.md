@@ -1,7 +1,7 @@
 ## [Harmony](https://harmony.pulsewidth.org.uk) has various URL parameters you can modify to control its behavior
 Some sources for info 
  - [Metabrainz post](https://community.metabrainz.org/t/harmony-music-metadata-aggregator-and-musicbrainz-importer/698641/113?u=lioncat6)
-
+ - [Other Metabrainz post](https://community.metabrainz.org/t/harmony-music-metadata-aggregator-and-musicbrainz-importer/698641/179?u=lioncat6)
 ### Harmony URL Formatting:
   - `https://harmony.pulsewidth.org.uk/release?url=` + `Spotify album url` + `paramerters`
   - Most URL parameters will be formatted as `param`=`value` separated by `&` *(with the exception of some not having a value)*
@@ -33,7 +33,7 @@ Some sources for info
       - `Deezer`, `Itunes`, `Spotify`, and `Tidal`
    - `preferred` **Default for SAMBL**
       - Whatever the last **user selected** providers were in a search
-      - In order to set this, you must go to harmony and manually search up an album URL with your preferred provider selection
+      - In order to set this, you can simply tick your predered providers on any page
    - `all`
       - Enables all possible providers
 ### Search Parameters
